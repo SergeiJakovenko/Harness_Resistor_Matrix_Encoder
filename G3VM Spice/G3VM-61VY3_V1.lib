@@ -1,0 +1,30 @@
+* ngspice behavioral model - G3VM-61VY3 (60 V, 0.7 A, SOP-4)
+* Pins: 1 = LED anode, 2 = LED cathode, 3/4 = load (bidirectional)
+.SUBCKT G3VM-61VY3 1 2 3 4
+
+* --- input LED (Vf ~1.27 V @ 5 mA, Cin 30 pF is the diode CJO) ---
+D_LED 1 5 D_G3VM
+V_SENSE 5 2 0
+
+* --- turn-on / turn-off delay (Ton ~2 ms, Toff ~0.1 ms) ---
+B_TRIG 6 0 V = 0.5*(1+tanh((I(V_SENSE)-1m)/0.3m))
+R_TRIG 6 0 1G
+D_ON 6 7 D_IDEAL
+R_ON 7 8 2.88k
+D_OFF 8 9 D_IDEAL
+R_OFF 9 6 144
+C_DELAY 8 0 1u
+
+* --- output switch ---
+S_OUT 3 4 8 0 SW_G3VM
+C_OUT 3 4 100p
+
+* --- I/O isolation ---
+C_IO1 1 3 0.4p
+C_IO2 2 4 0.4p
+R_IO 1 3 1G
+
+.MODEL D_G3VM D(IS=6e-17 N=1.5 RS=5 CJO=30p)
+.MODEL D_IDEAL D(IS=1e-15 N=0.05 RS=1)
+.MODEL SW_G3VM SW(Ron=0.15 Roff=30G Vt=0.5 Vh=0.1)
+.ENDS G3VM-61VY3

@@ -1,0 +1,31 @@
+* ngspice Behavioral Model for Omron/ARATAS G3VM-61VY3 (60V, 700mA SOP4)
+* Pins: 1=LED_Anode, 2=LED_Cathode, 3=Load_A, 4=Load_B
+.SUBCKT G3VM-61VY3 1 2 3 4
+
+* Input LED Stage (Vf typ = 1.27V @ 5mA, Cin = 30pF)
+D_LED 1 5 D_G3VM
+V_SENSE 5 2 0
+C_IN 1 2 30p
+
+* Delay / Timing Stage (Ton typ = 2.0ms, Toff typ = 0.1ms)
+B_TRIG 6 0 V = u(I(V_SENSE) - 1m)
+R_TRIG 6 0 1G
+D_ON 6 7 D_IDEAL
+R_ON 7 8 2.88m
+D_OFF 8 9 D_IDEAL
+R_OFF 9 6 144u
+C_DELAY 8 0 1
+
+* Output MOSFET Switch Stage (Ron typ = 0.15 Ohm, Ileak typ = 2nA, Cout = 100pF)
+S_OUT 3 4 8 0 SW_G3VM
+C_OUT 3 4 100p
+
+* I/O Isolation Capacitance (0.8pF) & Resistance (100T Ohm)
+C_IO1 1 3 0.4p
+C_IO2 2 4 0.4p
+R_IO 1 3 100T
+
+.MODEL D_G3VM D(IS=1e-18 N=1.5 RS=5 CJO=30p)
+.MODEL D_IDEAL D(IS=1e-15 N=0.01)
+.MODEL SW_G3VM VSWITCH(Ron=0.15 Roff=30G Von=0.6 Voff=0.4)
+.ENDS G3VM-61VY3
