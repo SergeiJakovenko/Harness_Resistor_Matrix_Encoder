@@ -19,7 +19,11 @@ report*.txt
 spicebjt5ma/
 spicemodelvom1271/
 ul_VOL617A-4T/
-Libraries/library/
+# вендорская папка библиотеки: игнорируем всё, кроме 3D-модели реле,
+# на которую ссылается плата (${KIPRJMOD}/Libraries/library/G3VM-61VY2/...)
+Libraries/library/*
+!Libraries/library/G3VM-61VY2/
+!Libraries/library/G3VM-61VY2/G3VM-61VY2.step
 
 # --- сгенерированное ---
 *.net
