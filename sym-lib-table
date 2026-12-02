@@ -1,5 +1,4 @@
-
 (sym_lib_table
-  (version 7)
-  (lib (name "_HRME_SYM")(type "KiCad")(uri "${KIPRJMOD}/Libraries/_HRME_SYM.kicad_sym")(options "")(descr ""))
+	(version 7)
+	(lib (name "_HRME_SYM") (type "KiCad") (uri "${KIPRJMOD}/Libraries/_HRME_SYM.kicad_sym") (options "") (descr ""))
 )

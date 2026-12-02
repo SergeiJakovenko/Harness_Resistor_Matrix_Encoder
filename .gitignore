@@ -30,9 +30,23 @@ Libraries/library/*
 *.rpt
 *.erc
 *.drc
-*.gbr
-*.drl
 *.zip
+# герберы KiCad: стандартные и Protel-расширения, файлы задания и сверловки
+*.gbr
+*.gbrjob
+*.drl
+*.xln
+*.gtl
+*.gts
+*.gtp
+*.gto
+*.gbl
+*.gbs
+*.gbp
+*.gbo
+*.gm1
+# папки вывода герберов
+Gerber*/
 
 # --- ОС и редакторы ---
 .DS_Store
