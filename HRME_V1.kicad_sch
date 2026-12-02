@@ -3727,7 +3727,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 56.642 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3993,7 +3993,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 163.322 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5069,7 +5069,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 136.652 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5357,7 +5357,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 27.94 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5488,7 +5488,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 216.662 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5619,7 +5619,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 83.312 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6042,7 +6042,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 27.94 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +6797,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 266.192 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7065,7 +7065,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 189.992 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7793,7 +7793,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 109.982 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8058,7 +8058,7 @@
 				)
 			)
 		)
-		(property "Value" "XY302R-2P-3.5-GN"
+		(property "Value" "XY302V-2P-3.5-GN"
 			(at 243.332 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
